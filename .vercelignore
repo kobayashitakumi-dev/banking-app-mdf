@@ -1,0 +1,11 @@
+.git
+.next
+.next-dev-broken-*
+node_modules
+.env
+.env.local
+.env.*
+dist
+coverage
+*.log
+*.tsbuildinfo
